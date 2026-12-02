@@ -1,0 +1,131 @@
+/* What a Lovely World — dreamy maritime gift page */
+:root {
+  --deep: #082d3b;
+  --deepest: #041d29;
+  --blue: #164b5b;
+  --sea: #4b8990;
+  --foam: #d8e9df;
+  --sand: #e7d8bd;
+  --gold: #e5bd83;
+  --ink: #123744;
+  --paper: #f0eee5;
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --sans: "DM Sans", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-weight: 300; }
+a { color: inherit; }
+.ocean-grain { position: fixed; inset: 0; pointer-events: none; z-index: 10; opacity: .09; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E"); }
+.topbar { position: absolute; z-index: 5; top: 0; left: 0; width: 100%; padding: 28px 5.5vw; display: flex; justify-content: space-between; align-items: center; color: rgba(245,245,232,.86); }
+.wordmark { text-decoration: none; font-size: 10px; letter-spacing: .22em; font-weight: 600; }
+.wordmark span { display: block; margin-top: 5px; font-size: 8px; letter-spacing: .34em; color: var(--gold); }
+.coordinates { font-size: 9px; letter-spacing: .16em; text-transform: uppercase; opacity: .72; }
+.hero { position: relative; min-height: 820px; height: 100svh; max-height: 1100px; overflow: hidden; color: #f6f1e7; background: radial-gradient(ellipse at 68% 32%, #537e7d 0%, #285a68 28%, #103e50 62%, #082b3a 100%); }
+.sun-glow { position: absolute; width: 55vw; height: 55vw; max-width: 760px; max-height: 760px; right: 7%; top: -20%; border-radius: 50%; background: radial-gradient(circle, rgba(237,196,137,.17), rgba(237,196,137,0) 68%); }
+.hero-copy { position: absolute; z-index: 3; left: 11vw; top: 22%; max-width: 680px; }
+.eyebrow { display: flex; align-items: center; gap: 12px; margin: 0 0 26px; font-size: 9px; letter-spacing: .24em; font-weight: 500; color: var(--gold); }
+.eyebrow-line { display: inline-block; width: 30px; height: 1px; background: currentColor; }
+h1, h2 { margin: 0; font-family: var(--serif); font-weight: 400; letter-spacing: -.035em; }
+.hero h1 { font-size: clamp(62px, 8.6vw, 128px); line-height: .83; }
+h1 em, h2 em { color: var(--gold); font-weight: 400; }
+.hero-intro { margin: 35px 0 0; color: rgba(246,241,231,.78); font-size: 13px; line-height: 1.9; letter-spacing: .025em; }
+.discover-link { display: inline-flex; align-items: center; gap: 12px; margin-top: 38px; text-decoration: none; text-transform: uppercase; font-size: 9px; letter-spacing: .18em; color: #f4e7d0; }
+.discover-link > span:last-child { font-size: 15px; transition: transform .25s ease; }
+.discover-link:hover > span:last-child { transform: translateY(4px); }
+.discover-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 12px var(--gold); }
+.sailing-scene { position: absolute; right: 0; bottom: 12%; width: 61%; height: 58%; overflow: hidden; }
+.distant-horizon { position: absolute; top: 47%; width: 100%; height: 1px; background: rgba(240,226,199,.25); }
+.sun { position: absolute; top: 10%; left: 55%; width: clamp(75px, 10vw, 145px); aspect-ratio: 1; border-radius: 50%; background: #e9c99c; box-shadow: 0 0 55px 20px rgba(235,197,143,.2), 0 0 140px 55px rgba(235,197,143,.1); }
+.sun-reflection { position: absolute; top: 42%; left: 50%; width: 22%; height: 46%; background: linear-gradient(180deg, rgba(235,197,143,.28), transparent); filter: blur(16px); transform: perspective(90px) rotateX(10deg); }
+.sailboat { position: absolute; z-index: 3; width: min(42vw, 480px); height: auto; left: 38%; top: 22%; filter: drop-shadow(0 10px 12px rgba(2,20,28,.2)); }
+.mast { stroke: #183c47; stroke-width: 4; }
+.sail { fill: #f0e5cf; stroke: rgba(20,54,64,.25); stroke-width: 1.5; }
+.sail-right { fill: #d7d9ca; }
+.hull { fill: #102e38; }
+.boat-ripple { fill: none; stroke: rgba(234,221,196,.65); stroke-width: 2; stroke-linecap: round; }
+.sea-layer { position: absolute; left: -5%; width: 110%; border-radius: 50% 50% 0 0 / 13% 13% 0 0; }
+.sea-back { height: 56%; bottom: -27%; background: linear-gradient(180deg, rgba(97,151,151,.55), #164c5b 55%, #0a3445); transform: rotate(-2deg); }
+.sea-front { height: 42%; bottom: -31%; background: linear-gradient(180deg, rgba(93,143,145,.55), #0a3545 70%); transform: rotate(2deg); opacity: .85; }
+.scene-caption { position: absolute; bottom: 7%; right: 7%; z-index: 4; font-size: 8px; letter-spacing: .2em; color: rgba(245,241,229,.62); }
+.scene-caption span { color: var(--gold); margin-right: 12px; }
+.hero-bottom { position: absolute; bottom: 30px; left: 5.5vw; right: 5.5vw; display: flex; justify-content: space-between; color: rgba(239,234,220,.52); font-size: 8px; letter-spacing: .2em; }
+.section-pad { padding: 145px 11vw; }
+.dedication { position: relative; background: var(--paper); }
+.eyebrow.dark { color: #9b805f; }
+.dedication-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 9vw; align-items: start; }
+.dedication h2 { font-size: clamp(48px, 6vw, 82px); line-height: .92; color: var(--ink); }
+.dedication h2 em, .closing h2 em { color: #9d8a6e; }
+.dedication-text { max-width: 420px; padding-top: 10px; color: #557079; font-size: 13px; line-height: 2.05; }
+.dedication-text p { margin: 0 0 18px; }
+.signature { padding-top: 12px; font-family: var(--serif); font-size: 24px; color: #9d8060; }
+.signature span { color: #c18b76; }
+.thin-wave { position: absolute; bottom: -1px; left: 0; width: 100%; height: 60px; opacity: .35; }
+.thin-wave svg { width: 100%; height: 100%; }
+.thin-wave path { fill: none; stroke: #9bb9b4; stroke-width: 1.3; }
+.music-section { position: relative; min-height: 760px; overflow: hidden; display: flex; align-items: center; justify-content: center; text-align: center; padding: 110px 24px 125px; color: #f5f0e5; background: radial-gradient(ellipse at 50% 45%, #225a68 0%, #103e50 48%, #062735 100%); }
+.music-section:before, .music-section:after { content: ""; position: absolute; width: 90vw; height: 90vw; border: 1px solid rgba(216,233,223,.08); border-radius: 50%; left: 50%; top: 50%; transform: translate(-50%,-50%); }
+.music-section:after { width: 68vw; height: 68vw; }
+.music-orb { position: absolute; border-radius: 50%; filter: blur(2px); pointer-events: none; }
+.orb-one { width: 250px; height: 250px; top: 5%; left: 7%; background: radial-gradient(circle, rgba(179,205,185,.1), transparent 70%); }
+.orb-two { width: 300px; height: 300px; bottom: 0; right: 3%; background: radial-gradient(circle, rgba(231,190,139,.11), transparent 70%); }
+.music-content { position: relative; z-index: 2; width: min(100%, 650px); }
+.music-content .eyebrow { justify-content: center; }
+.track-number { margin: 50px 0 18px; color: #a9c1bc; font-size: 8px; letter-spacing: .24em; }
+.music-content h2 { font-size: clamp(64px, 9vw, 112px); line-height: .78; }
+.music-content h2 em { color: #e8c99e; }
+.song-description { margin: 30px 0 42px; color: rgba(238,240,226,.7); font-family: var(--serif); font-size: 21px; }
+.player { display: flex; gap: 20px; align-items: center; max-width: 480px; margin: 0 auto; padding: 20px 24px; text-align: left; border: 1px solid rgba(230,232,218,.22); background: rgba(4,27,38,.22); backdrop-filter: blur(8px); }
+.play-button { flex: 0 0 52px; width: 52px; height: 52px; border-radius: 50%; border: 1px solid rgba(231,202,160,.8); background: transparent; color: #f0d7b1; display: grid; place-items: center; cursor: pointer; transition: background .25s, transform .25s; }
+.play-button:hover { background: rgba(231,202,160,.12); transform: scale(1.05); }
+.play-button svg { width: 21px; height: 21px; fill: currentColor; }
+.pause-icon { display: none; }
+.play-button.is-playing .play-icon { display: none; }
+.play-button.is-playing .pause-icon { display: block; }
+.player-details { min-width: 0; flex: 1; }
+.player-meta, .player-bottom { display: flex; justify-content: space-between; gap: 10px; color: #d8d8c8; font-size: 8px; letter-spacing: .12em; }
+.player-meta { margin-bottom: 12px; }
+#time-display { color: #a9c1bc; letter-spacing: .06em; white-space: nowrap; }
+.seek-bar { width: 100%; height: 2px; margin: 0 0 11px; display: block; accent-color: #e5bd83; cursor: pointer; }
+.seek-bar:disabled { opacity: .35; cursor: default; }
+.player-bottom { color: rgba(216,232,221,.48); font-size: 7px; }
+.audio-hint { margin: 18px 0 0; color: rgba(222,231,219,.48); font-size: 9px; letter-spacing: .08em; }
+.music-footer { position: absolute; z-index: 2; bottom: 30px; left: 5.5vw; right: 5.5vw; display: flex; justify-content: space-between; color: rgba(239,234,220,.48); font-size: 8px; letter-spacing: .2em; }
+.music-footer span:nth-child(2) { font-family: var(--serif); font-size: 20px; color: var(--gold); }
+.closing { text-align: center; background: #e8e8dc; padding-top: 125px; padding-bottom: 120px; }
+.closing .eyebrow { justify-content: center; }
+.closing h2 { margin-top: 25px; font-size: clamp(52px, 7vw, 92px); line-height: .9; color: var(--ink); }
+.closing-note { margin: 28px 0 0; color: #71878a; font-family: var(--serif); font-size: 22px; }
+.closing-mark { margin-top: 48px; color: #b48d72; font-family: var(--serif); font-size: 28px; }
+.footer { display: flex; justify-content: space-between; padding: 22px 5.5vw; background: #082b39; color: rgba(235,232,215,.48); font-size: 8px; letter-spacing: .18em; }
+@media (max-width: 760px) {
+  .topbar { padding: 22px 6vw; }
+  .coordinates { display: none; }
+  .hero { min-height: 760px; height: 100svh; max-height: 900px; }
+  .hero-copy { left: 8vw; right: 8vw; top: 19%; }
+  .hero h1 { font-size: clamp(58px, 13vw, 88px); }
+  .hero-intro { font-size: 12px; }
+  .sailing-scene { width: 100%; height: 48%; bottom: 9%; }
+  .sailboat { width: 68vw; left: 25%; top: 18%; }
+  .sun { left: 57%; top: 7%; }
+  .hero-bottom { left: 6vw; right: 6vw; bottom: 18px; font-size: 7px; }
+  .hero-bottom span:first-child { display: none; }
+  .section-pad { padding: 95px 8vw; }
+  .dedication-grid { grid-template-columns: 1fr; gap: 34px; }
+  .dedication h2 { font-size: 62px; }
+  .dedication-text { max-width: 100%; }
+  .music-section { min-height: 700px; padding: 100px 7vw; }
+  .music-content h2 { font-size: clamp(65px, 14vw, 95px); }
+  .song-description { font-size: 19px; }
+  .player { padding: 16px 14px; gap: 13px; }
+  .play-button { flex-basis: 46px; width: 46px; height: 46px; }
+  .player-meta, .player-bottom { font-size: 7px; }
+  .music-footer { left: 6vw; right: 6vw; font-size: 6px; }
+  .closing h2 { font-size: 58px; }
+  .closing-note { font-size: 19px; }
+  .footer { padding: 20px 6vw; font-size: 7px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}

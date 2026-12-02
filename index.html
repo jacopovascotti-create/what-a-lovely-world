@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#082d3b">
+  <meta name="description" content="Eine kleine Nachricht vom Meer – und ein Lied für dich.">
+  <title>What a Lovely World — A Message from the Sea</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ocean-grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="Zur Startseite">A MESSAGE <span>FROM THE SEA</span></a>
+    <span class="coordinates">Somewhere on the open sea · 00° 00′ N</span>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="sun-glow" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE SOMETHING FOR YOU</p>
+        <h1 id="hero-title">Somewhere,<br><em>the sea is singing.</em></h1>
+        <p class="hero-intro">Manche Dinge lassen sich schwer in Worte fassen.<br class="desktop-break"> Vielleicht ist Musik dafür der schönste Weg.</p>
+        <a class="discover-link" href="#song"><span class="discover-dot"></span> Entdecke deine Nachricht <span aria-hidden="true">↓</span></a>
+      </div>
+
+      <div class="sailing-scene" role="img" aria-label="Ein Segelboot fährt im warmen Abendlicht über das ruhige Meer.">
+        <div class="distant-horizon"></div>
+        <div class="sun"></div>
+        <div class="sun-reflection"></div>
+        <svg class="sailboat" viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M228 32 L228 229" class="mast"/>
+          <path d="M218 51 Q155 92 105 205 L218 205 Z" class="sail sail-left"/>
+          <path d="M239 67 Q294 111 345 205 L239 205 Z" class="sail sail-right"/>
+          <path d="M91 226 Q227 244 363 226 L333 253 Q226 269 119 253 Z" class="hull"/>
+          <path d="M229 25 L229 13" class="mast"/>
+          <path d="M95 278 Q150 269 205 278 T315 278 T425 278" class="boat-ripple"/>
+        </svg>
+        <div class="sea-layer sea-back"></div>
+        <div class="sea-layer sea-front"></div>
+        <div class="scene-caption"><span>01</span> THE OPEN WATER</div>
+      </div>
+      <div class="hero-bottom">
+        <span>MADE WITH LOVE</span>
+        <span class="scroll-mark">SCROLL TO EXPLORE&nbsp; ↓</span>
+        <span>JUST FOR YOU</span>
+      </div>
+    </section>
+
+    <section class="dedication section-pad" aria-labelledby="dedication-title">
+      <p class="eyebrow dark"><span class="eyebrow-line"></span> A NOTE FROM ME TO YOU</p>
+      <div class="dedication-grid">
+        <h2 id="dedication-title">For the moments<br>that feel like <em>forever.</em></h2>
+        <div class="dedication-text">
+          <p>Für all die kleinen und großen Abenteuer. Für neue Horizonte, salzige Luft, tiefe Atemzüge unter Wasser und dieses wunderbare Gefühl, gemeinsam unterwegs zu sein.</p>
+          <p>Ich wollte dir etwas schenken, das du immer wieder entdecken kannst. Einen kleinen Ort, an dem ein Stück von mir auf dich wartet.</p>
+          <p class="signature">Von mir. Für dich. <span>♡</span></p>
+        </div>
+      </div>
+      <div class="thin-wave" aria-hidden="true">
+        <svg viewBox="0 0 1200 80" preserveAspectRatio="none"><path d="M0 40 C150 5 250 75 400 40 S650 5 800 40 S1050 75 1200 40" /></svg>
+      </div>
+    </section>
+
+    <section class="music-section" id="song" aria-labelledby="song-title">
+      <div class="music-orb orb-one" aria-hidden="true"></div>
+      <div class="music-orb orb-two" aria-hidden="true"></div>
+      <div class="music-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> YOUR LITTLE SOUNDTRACK</p>
+        <p class="track-number">A SONG, JUST FOR YOU · 01</p>
+        <h2 id="song-title">What a<br><em>Lovely World</em></h2>
+        <p class="song-description">Ein kleines Stück Musik. Und ein Gedanke, der nur dir gehört.</p>
+
+        <div class="player" aria-label="Musikplayer">
+          <button class="play-button" id="play-button" type="button" aria-label="Musik abspielen" aria-pressed="false">
+            <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.8c0-.8.9-1.3 1.6-.9l9.1 5.3a1 1 0 0 1 0 1.7l-9.1 5.3c-.7.4-1.6-.1-1.6-.9V5.8Z"/></svg>
+            <svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+          </button>
+          <div class="player-details">
+            <div class="player-meta"><span id="player-status">PRESS PLAY TO LISTEN</span><span id="time-display">0:00 / 0:00</span></div>
+            <input id="seek-bar" class="seek-bar" type="range" min="0" max="100" value="0" step="0.1" aria-label="Musikposition" disabled>
+            <div class="player-bottom"><span>WHAT A LOVELY WORLD</span><span>MADE FOR YOU ♡</span></div>
+          </div>
+        </div>
+        <audio id="song-audio" preload="metadata">
+          <source src="assets/what-a-lovely-world.mp3" type="audio/mpeg">
+          Dein Browser unterstützt die Audiowiedergabe nicht.
+        </audio>
+        <p class="audio-hint" id="audio-hint">Tippe auf Play und lass dir einen Moment Zeit.</p>
+      </div>
+      <div class="music-footer"><span>LET THE MUSIC TAKE YOU SOMEWHERE</span><span>∞</span><span>WITH LOVE</span></div>
+    </section>
+
+    <section class="closing section-pad">
+      <p class="eyebrow dark"><span class="eyebrow-line"></span> UNTIL THE NEXT HORIZON</p>
+      <h2>Wherever we go,<br><em>what a lovely world.</em></h2>
+      <p class="closing-note">Auf all die Orte, die wir noch gemeinsam entdecken werden.</p>
+      <div class="closing-mark">♡</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>A SMALL GIFT FROM THE SEA</span>
+    <span>MADE WITH LOVE · ALWAYS</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
